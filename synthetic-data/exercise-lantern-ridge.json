@@ -1,0 +1,41 @@
+{
+  "classification": "UNCLASSIFIED",
+  "source": "synthetic",
+  "exerciseName": "EXERCISE LANTERN RIDGE",
+  "disclaimer": "Synthetic tabletop geometry over international waters in the North Atlantic. No real units, targets, facilities, or operational plans.",
+  "measures": [
+    {
+      "measureId": "CM-SYN-AA-01",
+      "kind": "assembly_area",
+      "label": "Training Assembly Area AMBER",
+      "resolution": 7,
+      "centroid": { "latitude": 45.02, "longitude": -29.97 },
+      "vertices": [
+        { "latitude": 45.00, "longitude": -30.00 },
+        { "latitude": 45.00, "longitude": -29.95 },
+        { "latitude": 45.05, "longitude": -29.95 },
+        { "latitude": 45.05, "longitude": -30.00 }
+      ]
+    },
+    {
+      "measureId": "CM-SYN-CP-01",
+      "kind": "checkpoint",
+      "label": "Training Checkpoint LANTERN-1",
+      "resolution": 8,
+      "centroid": { "latitude": 45.01, "longitude": -29.99 },
+      "vertices": []
+    },
+    {
+      "measureId": "CM-SYN-PL-01",
+      "kind": "phase_line",
+      "label": "Training Phase Line RIDGE",
+      "resolution": 8,
+      "centroid": { "latitude": 45.025, "longitude": -29.975 },
+      "vertices": [
+        { "latitude": 45.00, "longitude": -30.00 },
+        { "latitude": 45.025, "longitude": -29.975 },
+        { "latitude": 45.05, "longitude": -29.95 }
+      ]
+    }
+  ]
+}
